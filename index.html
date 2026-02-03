@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-light">
+    <button class="theme-toggle" id="themeBtn" aria-label="Toggle Theme">🌙</button>
+    <header class="main-header">Student Password</header>
+    <div class="container">
+        <div class="row">
+            <!-- Main Password Card -->
+            <div class="col">
+                <div class="glass-card">
+                    <h2 class="gradient-text">Password Master</h2>
+                    <form id="f">
+                        <div class="input-group">
+                            <input type="password" id="i" class="form-control" placeholder="Enter Password" required>
+                            <button class="btn btn-outline-secondary" type="button" id="t">👁️</button>
+                        </div>
+                        <div class="progress">
+                            <div id="b" class="progress-bar bg-danger" role="progressbar"></div>
+                        </div>
+                        <small id="m" class="strength-text">Strength: Weak</small>
+                        <button type="submit" class="btn btn-primary gradient-btn">Save Password</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Saved Passwords Card (Special Place) -->
+            <div class="col">
+                <div class="glass-card saved-section">
+                    <h5>Saved Passwords</h5>
+                    <hr>
+                    <div class="scroll-area">
+                        <ul id="l" class="list-group"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Documentation Toggle Button -->
+        <div style="text-align: center; margin-top: 30px;">
+            <button id="docToggleBtn" class="btn btn-outline-secondary"
+                style="position: static; transform: none; width: auto; padding: 10px 30px;">📖 Documentation</button>
+        </div>
+
+        <!-- Documentation Section -->
+        <div id="docSection" class="glass-card doc-card" style="display: none;">
+            <h2 class="gradient-text">Password Master - Dukumentiga Mashruuca</h2>
+
+            <div class="doc-info">
+                <strong>Magaca Ardayga:</strong> Ibraahim Dahir Muuse <br>
+                <strong>ID:</strong> C6240166
+            </div>
+
+            <h3>1. Ciwaanka Mashruuca</h3>
+            <p><strong>Password Master</strong> (Hubiyaha Awoodda Furaha Sirta ah)</p>
+
+            <h3>2. Sharaxaada Dhibaatada (Problem Statement)</h3>
+            <p>Furayaasha sirta ah (Passwords) ee daciifka ah waa qatar weyn oo xaga amniga ah. Dadka badanaa waxay si
+                ula-kac la'aan ah u sameystaan furayaal fudud oo la qiyaasi karo ama la jabsan karo. Mashruucan wuxuu
+                dadka ka caawinayaa inay sameystaan furayaal adag isagoo siinaya warbixin iyo talooyin toos ah
+                (real-time feedback), taasoo sare u qaadeysa amniga akoonadooda.</p>
+
+            <h3>3. Astaamaha (Features)</h3>
+            <ul>
+                <li><strong>Falanqeynta Awoodda Tooska ah</strong>: Isla markii aad qoraysid ayuu kuu sheegayaa inuu
+                    furahaagu yahay (Daciif, Dhexdhexaad, ama Adag).</li>
+                <li><strong>Talooyin Caqli-gal ah</strong>: Wuxuu ku siinayaa talooyin gaar ah (tusaale: "Kudar number",
+                    "Kudar calaamad") si loo xoojiyo furaha.</li>
+                <li><strong>Muuqaal Fal-celis ah</strong>: "Progress bar" midabkiisa iyo dhererkiisa isbadalayo iyadoo
+                    loo eegayo awoodda furaha.</li>
+                <li><strong>Qaris/Muujin</strong>: Astaanta isha (eye icon) ayaa kuu ogolaaneysa inaad aragto ama qariso
+                    waxa aad qortay.</li>
+                <li><strong>Keydinta Furayaasha</strong>: Isticmaaluhu wuxuu keydsan karaa furayaasha uu sameystay
+                    (waxaa lagu keydinayaa LocalStorage).</li>
+                <li><strong>Habka Habeenkii/Maalintii (Day/Night Mode)</strong>: Nashqad 'Premium' ah oo leh qaab
+                    Dahabi/Bulbuul ah (Day) iyo Madow (Night).</li>
+                <li><strong>Ku-shaqeynta Aaladaha Kala duwan (Responsive)</strong>: Wuxuu si fiican ugu shaqeynayaa
+                    Mobile-ka, Tablet-ka, iyo Computer-ka.</li>
+            </ul>
+
+            <h3>4. Tiknoolajiyada La Isticmaalay</h3>
+            <ul>
+                <li><strong>HTML5</strong>: Dhismaha iyo qaabeynta bogga.</li>
+                <li><strong>CSS3</strong>: Qurxinta, oo ay ku jiraan Flexbox, Variables, Gradients, iyo saameynta
+                    "Glassmorphism".</li>
+                <li><strong>JavaScript (ES6+)</strong>: Shaqada, maamulka DOM-ka, dhageysiga dhacdooyinka (Events), iyo
+                    LocalStorage.</li>
+            </ul>
+
+            <h3>5. Sida Loo Isticmaalo</h3>
+            <ol>
+                <li><strong>Qor Fure</strong>: Geli fure (password) meesha loogu talo galay.</li>
+                <li><strong>Fiiri Talooyinka</strong>: La soco "Progress bar-ka" iyo qoraalka talooyinka ee hoose.</li>
+                <li><strong>Hagaaji</strong>: Kudar calaamado (!@#), numbero (123), ama xarfo waaweyn ilaa uu cagaar
+                    noqdo (Strong).</li>
+                <li><strong>Muuji/Qari</strong>: Guji astaanta "Isha" si aad u aragto furahaaga.</li>
+                <li><strong>Keydi</strong>: Guji "Save Password" si aad u keydisato liiskaaga.</li>
+                <li><strong>Badal Muuqaalka</strong>: Guji astaanta Dayaxa/Qorraxda si aad u kala doorato qaabka
+                    Habeenkii ama Maalintii.</li>
+            </ol>
+
+            <h3>6. Fikradaha Farsamo (Technical Concepts)</h3>
+            <ul>
+                <li><strong>DOM Manipulation</strong>: Abuurista liiska furayaasha iyo badalida midabada si toos ah.
+                </li>
+                <li><strong>Event Handling</strong>: Dhageysiga marka wax la qorayo (keyup), marka la gujiyo (click),
+                    iyo foomka (submit).</li>
+                <li><strong>RegEx (Regular Expressions)</strong>: Waxaa loo isticmaalay in lagu ogaado numberada /\d/
+                    iyo calaamadaha /[^A-Za-z0-9]/.</li>
+                <li><strong>LocalStorage</strong>: Xogta waa la keydinayaa si aysan u lumin marka bogga la "refresh"
+                    gareeyo.</li>
+            </ul>
+        </div>
+
+        <footer>
+            <small>&copy; 2026 ibraahim dahir muuse (c6240166)</small>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
